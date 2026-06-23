@@ -1,0 +1,150 @@
+alloy,motif,E_bare_static_eV,bare_static_status,deltaE_CO_at_Pt_eV,CO_at_Pt_clean,deltaE_OH_at_Pt_eV,OH_at_Pt_clean,deltaE_OH_at_M_eV,OH_at_M_clean,deltaE_CO_at_Pt_eV_available,deltaE_OH_at_Pt_eV_available,deltaE_OH_at_M_eV_available,n_available_targets,has_CO_and_OH_Pt,has_all_three_targets,prelim_keep_flag,wide_table_note
+PtAg,Pt_skin_sub_M3,-144.21766443,completed,-1.44736249,yes,1.114386415,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtAg,sub_M1_underPt,-150.5654659,completed,-1.71509088,yes,0.819573575,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtAg,top_M1,-150.78919233,completed,-1.72688051,yes,0.779259755,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtAg,top_M1_sub_M1_underM,-147.3329532,completed,-1.69230518,yes,0.766094255,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtAg,top_M1_sub_M1_underPt,-147.31267515,completed,-1.67578832,yes,0.831904405,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtAg,top_M2_adj,-147.58599597,completed,-1.7774487,yes,,no,,not_applicable_or_missing,yes,no,no,1,no,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtAg,top_M2_adj_sub_M1_underPt,-144.08340756,completed,-1.68839255,yes,0.845206175,yes,1.371965625,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtAg,top_M2_sep,-147.47178122,completed,-1.76019142,yes,0.721905175,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtAg,top_M3_compact,-144.32261066,completed,-1.83077092,yes,0.748750665,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtAg,top_M3_sub_M3_mixed,-134.51286483,completed,-1.73958991,yes,0.778310245,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtAu,Pt_skin_sub_M3,-144.80596107,completed,-1.66419452,yes,0.907840185,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtAu,sub_M1_underPt,-150.841146,completed,-1.73830886,yes,0.818627115,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtAu,top_M1,-151.39600619,completed,-1.66463963,yes,0.850783035,yes,1.788785805,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtAu,top_M1_sub_M1_underM,-148.26417537,completed,-1.65417506,yes,0.829616095,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtAu,top_M1_sub_M1_underPt,-148.22091052,completed,-1.65296956,yes,0.873911685,yes,1.793863775,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtAu,top_M2_adj,-148.73621856,completed,-1.6250326,yes,0.891229625,yes,1.763499815,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtAu,top_M2_adj_sub_M1_underPt,-145.56299439,completed,-1.59659799,yes,0.917998095,yes,1.774926985,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtAu,top_M2_sep,-148.69898975,completed,-1.61608257,yes,0.886455915,yes,1.796483615,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtAu,top_M3_compact,-146.03061611,completed,-1.62564323,yes,0.897018325,yes,1.739294755,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtAu,top_M3_sub_M3_mixed,-137.07446611,completed,-1.62169619,yes,0.970826365,yes,1.797378695,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtBi,Pt_skin_sub_M3,-147.47926647,completed,-1.11154732,yes,1.322762525,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtBi,sub_M1_underPt,-151.98830798,completed,,no,,no,,not_applicable_or_missing,no,no,no,0,no,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtBi,top_M1,-153.38844358,completed,-1.45684755,yes,0.731438365,yes,0.815514335,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtBi,top_M1_sub_M1_underM,-151.48493955,completed,-1.44880806,yes,0.778262355,yes,0.785818155,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtBi,top_M1_sub_M1_underPt,-151.25587374,completed,,no,0.880451245,yes,0.853941045,yes,no,yes,yes,2,no,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtBi,top_M2_adj,-152.37767831,completed,-1.3252399,yes,0.767533195,yes,0.672903475,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtBi,top_M2_adj_sub_M1_underPt,-150.25931274,completed,,no,0.845353555,yes,0.710144445,yes,no,yes,yes,2,no,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtBi,top_M2_sep,-152.37948866,completed,-1.34467396,yes,0.623064085,yes,0.678775685,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtBi,top_M3_compact,-151.21344984,completed,-1.4768361,yes,,no,0.704259095,yes,yes,no,yes,2,no,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtCo,Pt_skin_sub_M3,-156.29953113,completed,-1.29555976,yes,0.972319145,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtCo,sub_M1_underPt,-154.79117564,completed,-1.63703348,yes,0.832945465,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtCo,top_M1,-154.17095819,completed,-1.82496716,yes,0.710608325,yes,0.336463085,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtCo,top_M1_sub_M1_underM,-154.9517828,completed,-1.82589851,yes,0.697891925,yes,0.389901775,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtCo,top_M1_sub_M1_underPt,-154.96255596,completed,-1.71468334,yes,0.765184255,yes,0.321805875,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtCo,top_M2_adj,-154.31125546,completed,-1.93219933,yes,0.638892385,yes,0.260514795,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtCo,top_M2_adj_sub_M1_underPt,-155.11415325,completed,-1.82331629,yes,0.682954895,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtCo,top_M2_sep,-154.29069625,completed,-1.9055083,yes,0.634954195,yes,0.299180045,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtCo,top_M3_compact,-154.41617636,completed,-2.03404373,yes,0.533267335,yes,0.185527585,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtCo,top_M3_sub_M3_mixed,-156.83327172,completed,-1.56388538,yes,0.736487335,yes,0.217171045,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtCu,Pt_skin_sub_M3,-148.9212978,completed,-1.19751502,yes,1.283135085,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtCu,sub_M1_underPt,-152.24532146,completed,-1.64935963,yes,0.836139265,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtCu,top_M1,-151.76381764,completed,-1.79069777,yes,0.753379175,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtCu,top_M1_sub_M1_underM,-149.88905545,completed,-1.77225248,yes,0.729070385,yes,0.749544025,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtCu,top_M1_sub_M1_underPt,-149.96901782,completed,-1.69659895,yes,0.786566805,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtCu,top_M2_adj,-149.5060755,completed,-1.91070525,yes,0.688861125,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtCu,top_M2_adj_sub_M1_underPt,-147.69086177,completed,-1.79988361,yes,0.706256085,yes,0.528404235,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtCu,top_M2_sep,-149.43758973,completed,-1.86800112,yes,0.684374115,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtCu,top_M3_compact,-147.20307132,completed,-2.00512605,yes,0.599204575,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtCu,top_M3_sub_M3_mixed,-141.78430342,completed,-1.60038436,yes,,no,0.260626645,yes,yes,no,yes,2,no,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtFe,Pt_skin_sub_M3,-160.00379571,completed,-1.20198307,yes,0.978948975,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtFe,sub_M1_underPt,-155.94512087,completed,-1.61086612,yes,0.851454925,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtFe,top_M1,-155.21489754,completed,-1.81823283,yes,0.703262775,yes,0.127407035,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtFe,top_M1_sub_M1_underM,-157.27422503,completed,-1.81342537,yes,0.704568605,yes,0.209314835,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtFe,top_M1_sub_M1_underPt,-157.15315697,completed,-1.68462687,yes,0.774454225,yes,0.104069365,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtFe,top_M2_adj,-156.50276987,completed,-1.84438489,yes,0.699566595,yes,0.106613465,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtFe,top_M2_adj_sub_M1_underPt,-158.43775087,completed,-1.72197939,yes,0.762266835,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtFe,top_M2_sep,-156.37465067,completed,-1.89897503,yes,0.623384855,yes,0.078892445,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtFe,top_M3_compact,-157.70559684,completed,-1.9403968,yes,0.590842615,yes,0.083374855,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtFe,top_M3_sub_M3_mixed,-163.93068491,completed,-1.48854571,yes,0.715956715,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtIr,Pt_skin_sub_M3,-161.57468084,completed,-1.56927637,yes,0.751630055,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtIr,sub_M1_underPt,-156.55172996,completed,-1.66726574,yes,0.798535675,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtIr,top_M1,-156.12450147,completed,-1.72934379,yes,0.785646955,yes,0.269250225,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtIr,top_M1_sub_M1_underM,-158.77562943,completed,-1.71242803,yes,0.796609505,yes,0.258146405,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtIr,top_M1_sub_M1_underPt,-158.64042725,completed,-1.66510162,yes,0.788006125,yes,0.261971625,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtIr,top_M2_adj,-158.29598327,completed,-1.71749446,yes,0.784831775,yes,0.289685965,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtIr,top_M2_adj_sub_M1_underPt,-160.80198833,completed,-1.65554685,yes,0.787689485,yes,0.288544115,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtIr,top_M2_sep,-158.24644484,completed,-1.71062227,yes,0.781941675,yes,0.262777885,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtIr,top_M3_compact,-160.4837203,completed,-1.69292528,yes,0.805769665,yes,0.349696935,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtIr,top_M3_sub_M3_mixed,-168.3461117,completed,-1.56695073,yes,0.772680925,yes,0.358561465,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtMo,Pt_skin_sub_M3,-173.72522935,completed,-1.13112115,yes,0.810303785,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtMo,sub_M1_underPt,-161.13755208,completed,-1.4712971,yes,0.926129695,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtMo,top_M1,-159.81309428,completed,-1.67308798,yes,0.763446695,yes,-0.385517085,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtMo,top_M1_sub_M1_underM,-166.54871971,completed,-1.69506822,yes,0.753838875,yes,-0.374712835,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtMo,top_M1_sub_M1_underPt,-166.66203892,completed,-1.46014743,yes,0.855820115,yes,-0.491747535,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtMo,top_M2_adj,-165.07528592,completed,-1.55791327,yes,0.759285595,yes,-0.448373205,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtMo,top_M2_adj_sub_M1_underPt,-171.59243619,completed,-1.53546596,yes,0.724502445,yes,-0.544201055,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtMo,top_M2_sep,-165.24441763,completed,-1.67774809,yes,,no,-0.477318115,yes,yes,no,yes,2,no,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtMo,top_M3_compact,-169.9906917,completed,-1.60659958,yes,,no,-0.580285895,yes,yes,no,yes,2,no,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtMo,top_M3_sub_M3_mixed,-187.80439298,completed,-1.15144054,yes,,no,-0.554567375,yes,yes,no,yes,2,no,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtNi,Pt_skin_sub_M3,-152.83525766,completed,-1.34628705,yes,1.034250275,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtNi,sub_M1_underPt,-153.62673847,completed,-1.6538883,yes,0.828998805,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtNi,top_M1,-153.1056398,completed,-1.82014193,yes,0.723720975,yes,0.731274555,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtNi,top_M1_sub_M1_underM,-152.66227294,completed,-1.81859364,yes,0.701374515,yes,0.744945885,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtNi,top_M1_sub_M1_underPt,-152.72533815,completed,-1.72751879,yes,0.765850385,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtNi,top_M2_adj,-152.16302552,completed,-1.93589926,yes,0.647916535,yes,0.630624125,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtNi,top_M2_adj_sub_M1_underPt,-151.79748882,completed,-1.83838121,yes,0.678402095,yes,0.240994005,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtNi,top_M2_sep,-152.15326294,completed,-1.89939488,yes,0.649646705,yes,0.684480545,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtNi,top_M3_compact,-151.18980898,completed,-2.04694251,yes,0.540687215,yes,0.530654075,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtNi,top_M3_sub_M3_mixed,-149.9099299,completed,-1.658431,yes,,no,,not_applicable_or_missing,yes,no,no,1,no,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtPb,Pt_skin_sub_M3,-145.85050468,completed,-1.20546985,yes,,no,,not_applicable_or_missing,yes,no,no,1,no,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtPb,sub_M1_underPt,-151.6196912,completed,-1.67357525,yes,,no,,not_applicable_or_missing,yes,no,no,1,no,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtPb,top_M1,-152.98633916,completed,-1.50709049,yes,0.741356295,yes,1.078391335,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtPb,top_M1_sub_M1_underM,-150.7025637,completed,-1.47242854,yes,0.768139325,yes,1.017290745,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtPb,top_M1_sub_M1_underPt,-150.4360284,completed,,no,0.841102145,yes,1.063926425,yes,no,yes,yes,2,no,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtPb,top_M2_adj,-151.60972808,completed,-1.38143492,yes,0.731028425,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtPb,top_M2_adj_sub_M1_underPt,-149.00937353,completed,-1.39466166,yes,0.778099775,yes,0.835681485,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtPb,top_M2_sep,-151.67717096,completed,,no,0.719311765,yes,0.923912175,yes,no,yes,yes,2,no,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtPb,top_M3_compact,-150.16419017,completed,-1.23500131,yes,0.559536785,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtPd,Pt_skin_sub_M3,-151.75711704,completed,-1.68791698,yes,0.853661155,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtPd,sub_M1_underPt,-153.26718406,completed,-1.7256994,yes,0.813445625,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtPd,top_M1,-153.15654585,completed,-1.78800077,yes,0.739556435,yes,1.078400885,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtPd,top_M1_sub_M1_underM,-152.38694231,completed,-1.79036762,yes,0.724805455,yes,1.083102985,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtPd,top_M1_sub_M1_underPt,-152.40669697,completed,-1.76414143,yes,0.768973175,yes,1.066699955,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtPd,top_M2_adj,-152.29359092,completed,-1.84112948,yes,0.685046965,yes,1.005797055,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtPd,top_M2_adj_sub_M1_underPt,-151.5479625,completed,-1.80238408,yes,0.745988815,yes,0.991894995,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtPd,top_M2_sep,-152.29655919,completed,-1.82760664,yes,0.689197395,yes,1.064825195,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtPd,top_M3_compact,-151.43538984,completed,-1.88128501,yes,0.637894015,yes,1.016570075,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtPd,top_M3_sub_M3_mixed,-149.11099218,completed,-1.83590457,yes,,no,1.000185555,yes,yes,no,yes,2,no,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtRh,Pt_skin_sub_M3,-157.71854259,completed,-1.57214927,yes,0.811072955,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtRh,sub_M1_underPt,-155.27790151,completed,-1.68694671,yes,0.809180005,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtRh,top_M1,-154.80725712,completed,-1.78295139,yes,0.721789655,yes,0.484958015,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtRh,top_M1_sub_M1_underM,-156.08649645,completed,-1.77731411,yes,0.724475105,yes,0.498481935,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtRh,top_M1_sub_M1_underPt,-156.07371398,completed,-1.72829782,yes,0.735710755,yes,0.485119675,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtRh,top_M2_adj,-155.59748837,completed,-1.82216843,yes,,no,0.415149105,yes,yes,no,yes,2,no,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtRh,top_M2_adj_sub_M1_underPt,-156.86992221,completed,-1.76884367,yes,0.675460125,yes,0.410620655,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtRh,top_M2_sep,-155.61700742,completed,-1.81641942,yes,0.671372145,yes,0.491609855,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtRh,top_M3_compact,-156.40858621,completed,-1.85675633,yes,,no,0.384827985,yes,yes,no,yes,2,no,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtRh,top_M3_sub_M3_mixed,-160.22430904,completed,-1.66696254,yes,,no,,not_applicable_or_missing,yes,no,no,1,no,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtRu,Pt_skin_sub_M3,-163.53618927,completed,-1.42811644,yes,0.793422275,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtRu,sub_M1_underPt,-157.17795169,completed,-1.59562012,yes,0.832272115,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtRu,top_M1,-156.45392931,completed,-1.74836567,yes,0.733241715,yes,0.152589875,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtRu,top_M1_sub_M1_underM,-159.81117387,completed,-1.73527032,yes,0.737809275,yes,0.208981415,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtRu,top_M1_sub_M1_underPt,-159.58503287,completed,-1.62396771,yes,0.772251665,yes,0.118991425,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtRu,top_M2_adj,-159.00996292,completed,-1.74445692,yes,,no,0.141505945,yes,yes,no,yes,2,no,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtRu,top_M2_adj_sub_M1_underPt,-162.13143915,completed,-1.63170407,yes,0.743453555,yes,0.133632875,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtRu,top_M2_sep,-158.95092697,completed,-1.74569023,yes,,no,0.130369255,yes,yes,no,yes,2,no,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtRu,top_M3_compact,-161.55533723,completed,-1.75032357,yes,,no,,not_applicable_or_missing,yes,no,no,1,no,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtRu,top_M3_sub_M3_mixed,-171.47977496,completed,-1.46110946,yes,0.730656765,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtSn,Pt_skin_sub_M3,-150.97707254,completed,-1.01145675,yes,1.243269955,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtSn,sub_M1_underPt,-153.50758699,completed,-1.62785458,yes,,no,,not_applicable_or_missing,yes,no,no,1,no,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtSn,top_M1,-153.73679748,completed,-1.56537463,yes,0.863966415,yes,0.522826475,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtSn,top_M1_sub_M1_underM,-153.02882561,completed,-1.54241098,yes,,no,0.376649805,yes,yes,no,yes,2,no,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtSn,top_M1_sub_M1_underPt,-153.13485627,completed,-1.51900429,yes,,no,0.560257145,yes,yes,no,yes,2,no,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtSn,top_M2_adj,-153.14158241,completed,-1.37922942,yes,0.952319225,yes,0.344458735,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtSn,top_M2_adj_sub_M1_underPt,-152.49604689,completed,-1.3679734,yes,0.950367335,yes,0.375397665,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtSn,top_M2_sep,-153.38398916,completed,,no,0.921741105,yes,0.559532195,yes,no,yes,yes,2,no,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtSn,top_M3_compact,-152.40658163,completed,-1.4575256,yes,,no,0.143540365,yes,yes,no,yes,2,no,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtSn,top_M3_sub_M3_mixed,-148.65348397,completed,,no,,no,,not_applicable_or_missing,no,no,no,0,no,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtZn,Pt_skin_sub_M3,-144.1487535,completed,-0.86827655,yes,1.573107645,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtZn,sub_M1_underPt,-150.76921355,completed,-1.62311417,yes,0.857848655,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtZn,top_M1,-150.26972017,completed,-1.73836,yes,0.779768065,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtZn,top_M1_sub_M1_underM,-146.83858544,completed,-1.73032638,yes,0.768874205,yes,0.672208275,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtZn,top_M1_sub_M1_underPt,-146.94347011,completed,-1.63843653,yes,0.839504075,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtZn,top_M2_adj,-146.50432409,completed,-1.83257814,yes,,no,,not_applicable_or_missing,yes,no,no,1,no,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtZn,top_M2_adj_sub_M1_underPt,-143.11100654,completed,-1.70391444,yes,0.812482965,yes,0.442135795,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtZn,top_M2_sep,-146.36024712,completed,-1.78622457,yes,0.709481405,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage
+PtZn,top_M3_compact,-142.55450692,completed,-1.89873441,yes,0.685900465,yes,0.449107945,yes,yes,yes,yes,3,yes,yes,yes,all three adsorption targets available
+PtZn,top_M3_sub_M3_mixed,-132.04073819,completed,-1.09849482,yes,,no,0.275736985,yes,yes,no,yes,2,no,no,yes,partial target availability; do not impute at preliminary cleaning stage
+Pt_ref,Pt_ref,-154.01991526,completed,-1.74159828,yes,0.799716305,yes,,not_applicable_or_missing,yes,yes,no,2,yes,no,yes,partial target availability; do not impute at preliminary cleaning stage

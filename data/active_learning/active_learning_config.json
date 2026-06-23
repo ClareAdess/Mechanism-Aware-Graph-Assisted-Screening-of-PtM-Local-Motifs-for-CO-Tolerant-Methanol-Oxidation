@@ -1,0 +1,26 @@
+{
+  "latent_path": "outputs/megnet_latent_grouped/megnet_latent_vectors.csv",
+  "graph_local_path": "outputs/tables/graph_local_descriptors.csv",
+  "feature_sets": [
+    "descriptor_plus_megnet_latent",
+    "full_current_plus_megnet_latent"
+  ],
+  "strategies": [
+    "random",
+    "uncertainty",
+    "ucb_goal"
+  ],
+  "targets": [
+    "CO_at_Pt",
+    "OH_at_Pt",
+    "OH_at_M"
+  ],
+  "n_repeats": 20,
+  "n_initial": 20,
+  "batch_size": 5,
+  "max_labels": 0,
+  "topk": 10,
+  "beta": 2.0,
+  "seed": 2026,
+  "max_labels_resolved": null
+}

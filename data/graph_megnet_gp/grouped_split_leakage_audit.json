@@ -1,0 +1,13 @@
+{
+  "split_rule": "existing_split",
+  "manifest_rows": 357,
+  "n_train_samples": 286,
+  "n_val_samples": 71,
+  "n_train_unique_structures": 118,
+  "n_val_unique_structures": 29,
+  "n_shared_structures": 0,
+  "n_val_samples_with_seen_structure": 0,
+  "fraction_val_samples_with_seen_structure": 0.0,
+  "structure_column": "structure_id",
+  "shared_structures_preview": []
+}

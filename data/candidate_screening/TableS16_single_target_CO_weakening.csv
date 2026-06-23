@@ -1,0 +1,16 @@
+Rank,Motif ID,M,Motif family,Eads(CO@Pt) / eV,CO-weakening score,OH@M available,Delta E_OH^(M-Pt) / eV,Reason not classified as complete
+1,PtZn__Pt_skin_sub_M3,Zn,Pt_skin,-0.868,1.000,No,,OH@M unavailable; Delta E unavailable
+2,PtSn__Pt_skin_sub_M3,Sn,Pt_skin,-1.011,0.879,No,,OH@M unavailable; Delta E unavailable
+3,PtZn__top_M3_sub_M3_mixed,Zn,top_M3,-1.098,0.805,Yes,,OH@Pt unavailable; Delta E unavailable
+4,PtBi__Pt_skin_sub_M3,Bi,Pt_skin,-1.112,0.794,No,,OH@M unavailable; Delta E unavailable
+5,PtMo__Pt_skin_sub_M3,Mo,Pt_skin,-1.131,0.777,No,,OH@M unavailable; Delta E unavailable
+6,PtMo__top_M3_sub_M3_mixed,Mo,top_M3,-1.151,0.760,Yes,,OH@Pt unavailable; Delta E unavailable
+7,PtCu__Pt_skin_sub_M3,Cu,Pt_skin,-1.198,0.721,No,,OH@M unavailable; Delta E unavailable
+8,PtFe__Pt_skin_sub_M3,Fe,Pt_skin,-1.202,0.717,No,,OH@M unavailable; Delta E unavailable
+9,PtPb__Pt_skin_sub_M3,Pb,Pt_skin,-1.205,0.714,No,,OH@M unavailable; OH@Pt unavailable; Delta E unavailable
+10,PtPb__top_M3_compact,Pb,top_M3_compact,-1.235,0.689,No,,OH@M unavailable; Delta E unavailable
+11,PtCo__Pt_skin_sub_M3,Co,Pt_skin,-1.296,0.637,No,,OH@M unavailable; Delta E unavailable
+12,PtBi__top_M2_sep,Bi,top_M2_sep,-1.345,0.596,Yes,0.056,OH not M-preferred
+13,PtNi__Pt_skin_sub_M3,Ni,Pt_skin,-1.346,0.594,No,,OH@M unavailable; Delta E unavailable
+14,PtPb__top_M2_adj,Pb,top_M2_adj,-1.381,0.565,No,,OH@M unavailable; Delta E unavailable
+15,PtPb__top_M2_adj_sub_M1_underPt,Pb,top_M2_adj,-1.395,0.553,Yes,0.058,OH not M-preferred

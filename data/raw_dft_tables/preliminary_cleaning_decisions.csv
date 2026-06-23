@@ -1,0 +1,6 @@
+rule_id,object,criterion,action,affected_rows,note
+R1,static calculations,"normal_end=yes, energy extracted from OUTCAR_TOTEN, severe_keywords empty",keep,509,All 509 static/gas rows are completed in refreshed table.
+R2,adsorption long table,energy_status=computed and clean_dataset_flag=yes,keep all 357 rows,357,No adsorption row is removed in preliminary cleaning.
+R3,statistical extremes,outside 1.5×IQR within each adsorption_type,"flag only, do not delete",25,"Extremes are chemically interpretable, e.g. weak CO on PtZn/PtSn skin, strong OH@M on PtMo, weak OH@M on PtAu."
+R4,wide motif table missing target values,missing deltaE for one or more adsorption targets,"leave as missing, do not impute",78,Missing values are due to failed/filtered adsorption relaxation and should not be statistically filled at this stage.
+R5,known excluded structures,bare strong reconstruction or adsorption migration/nonconvergence,"exclude from clean dataset, document in manuscript/SI",not in refreshed clean table,Includes PtBi/top_M3_sub_M3_mixed and PtPb/top_M3_sub_M3_mixed bare reconstructions; 57 adsorption nonconverged/error cases; 2 OH@Pt→M migration cases.

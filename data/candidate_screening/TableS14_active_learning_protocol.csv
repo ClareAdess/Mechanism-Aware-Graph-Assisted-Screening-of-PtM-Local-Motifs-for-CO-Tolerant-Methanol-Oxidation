@@ -1,0 +1,14 @@
+Item,Value
+Latent feature source,outputs/megnet_latent_grouped/megnet_latent_vectors.csv
+Graph-local descriptor source,outputs/tables/graph_local_descriptors.csv
+Feature sets evaluated,"descriptor_plus_megnet_latent, full_current_plus_megnet_latent"
+Acquisition strategies,"random, uncertainty, ucb_goal"
+Adsorption targets,"CO_at_Pt, OH_at_Pt, OH_at_M"
+Initial labeled samples,20
+Batch size per round,5
+Number of repeats,20
+Top-k definition,10
+UCB beta,2.0
+Random seed,2026
+Primary global metric,Remaining-pool MAE and RMSE
+Primary discovery metric,Top-10 candidate recovery rate

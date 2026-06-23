@@ -1,0 +1,18 @@
+{
+  "created_at": "2026-06-23T18:36:14",
+  "roots": [
+    "/Users/huitailang/Desktop/third/PtM_MOR_ML_project",
+    "/Users/huitailang/Desktop/third"
+  ],
+  "output": "/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release",
+  "missing_count": 7,
+  "missing": [
+    "data/descriptor_baseline\tdescriptor_baseline_fold_results.csv",
+    "data/descriptor_baseline\terror_diagnostics_summary.csv",
+    "data/descriptor_baseline\tlargest_residual_cases.csv",
+    "data/descriptor_baseline\telementwise_error_summary.csv",
+    "data/graph_megnet_gp\tloao_elementwise_heatmap_source.csv",
+    "data/graph_megnet_gp\tgp_uncertainty_diagnostics.csv",
+    "data/active_learning\ttop10_recovery_curves.csv"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "topk": 10,
+  "candidate_top_n": 30,
+  "n_structures_total": 147,
+  "n_structures_with_all_three_targets": 71,
+  "n_target_specific_top_candidates": 30,
+  "n_active_learning_selected_rows": 35640,
+  "n_first_hit_rows": 180,
+  "best_filter_score": 1.0
+}

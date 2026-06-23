@@ -1,0 +1,102 @@
+PtM MOR minimal GitHub release extraction report
+Created at: 2026-06-23T18:36:10
+Search roots:
+  - /Users/huitailang/Desktop/third/PtM_MOR_ML_project
+  - /Users/huitailang/Desktop/third
+
+=== CODE ===
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/scripts/01_check_dataset.py	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/code/01_check_dataset.py
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/scripts/02_train_descriptor_baselines.py	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/code/02_train_descriptor_baselines.py
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/scripts/03_leave_one_alloy_out.py	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/code/03_leave_one_alloy_out.py
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/scripts/04_make_baseline_figures.py	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/code/04_make_baseline_figures.py
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/scripts/05_candidate_screening.py	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/code/05_candidate_screening.py
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/scripts/06_graph_descriptor_extraction.py	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/code/06_graph_descriptor_extraction.py
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/scripts/07_active_learning_simulation.py	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/code/07_active_learning_simulation.py
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/scripts/08_feature_set_ablation.py	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/code/08_feature_set_ablation.py
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/scripts/10_error_diagnostics.py	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/code/10_error_diagnostics.py
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/scripts/11_extract_graph_local_descriptors.py	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/code/11_extract_graph_local_descriptors.py
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/scripts/12_train_graph_enhanced_baselines.py	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/code/12_train_graph_enhanced_baselines.py
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/scripts/13_build_megnet_graph_dataset.py	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/code/13_build_megnet_graph_dataset.py
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/scripts/14_pretrain_megnet_encoder_descriptor_guided.py	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/code/14_pretrain_megnet_encoder_descriptor_guided.py
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/scripts/14_pretrain_megnet_encoder_descriptor_guided_grouped.py	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/code/14_pretrain_megnet_encoder_descriptor_guided_grouped.py
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/scripts/15_extract_megnet_latent_vectors.py	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/code/15_extract_megnet_latent_vectors.py
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/scripts/16_train_gp_on_megnet_latent.py	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/code/16_train_gp_on_megnet_latent.py
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/scripts/17_retrospective_active_learning.py	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/code/17_retrospective_active_learning.py
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/scripts/18_interpret_active_learning_candidates.py	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/code/18_interpret_active_learning_candidates.py
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/scripts/run_all_quick.sh	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/code/run_all_quick.sh
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/scripts/run_megnet_descriptor_guided_pretraining.sh	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/code/run_megnet_descriptor_guided_pretraining.sh
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/scripts/run_megnet_gp_surrogate.sh	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/code/run_megnet_gp_surrogate.sh
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/scripts/run_retrospective_active_learning.sh	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/code/run_retrospective_active_learning.sh
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/scripts/run_candidate_interpretation.sh	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/code/run_candidate_interpretation.sh
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/scripts/pack_candidate_interpretation_outputs.sh	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/code/pack_candidate_interpretation_outputs.sh
+
+=== data/raw_dft_tables ===
+COPIED	/Users/huitailang/Desktop/third/计算后数据/初步清理数据/adsorption_energy_table_preliminary_cleaned.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/raw_dft_tables/adsorption_energy_table_preliminary_cleaned.csv	rows=357
+COPIED	/Users/huitailang/Desktop/third/计算后数据/初步清理数据/main_motif_energy_matrix_preliminary_cleaned.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/raw_dft_tables/main_motif_energy_matrix_preliminary_cleaned.csv	rows=149
+COPIED	/Users/huitailang/Desktop/third/计算后数据/初步清理数据/preliminary_cleaning_decisions.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/raw_dft_tables/preliminary_cleaning_decisions.csv	rows=5
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_screening_project/04_data_tables/master_table_v1_bare.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/raw_dft_tables/master_table_v1_bare.csv	rows=151
+COPIED	/Users/huitailang/Desktop/third/计算后数据/吸附能计算原始数据_bare_adsorb_ref/04_data_tables/adsorption_energy_table.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/raw_dft_tables/adsorption_energy_table.csv	rows=357
+COPIED	/Users/huitailang/Desktop/third/计算后数据/吸附能计算原始数据_bare_adsorb_ref/04_data_tables/main_adsorption_energy_long.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/raw_dft_tables/main_adsorption_energy_long.csv	rows=357
+COPIED	/Users/huitailang/Desktop/third/计算后数据/吸附能计算原始数据_bare_adsorb_ref/04_data_tables/main_motif_energy_matrix_wide.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/raw_dft_tables/main_motif_energy_matrix_wide.csv	rows=149
+
+=== data/descriptor_baseline ===
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/outputs/tables/descriptor_baseline_results.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/descriptor_baseline/descriptor_baseline_results.csv	rows=45
+MISSING_DATA	data/descriptor_baseline	descriptor_baseline_fold_results.csv
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/outputs/tables/descriptor_baseline_cv_predictions.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/descriptor_baseline/descriptor_baseline_cv_predictions.csv	rows=21420
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/outputs/tables/feature_set_ablation_results.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/descriptor_baseline/feature_set_ablation_results.csv	rows=150
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/outputs/tables/feature_set_ablation_best_by_target_cv.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/descriptor_baseline/feature_set_ablation_best_by_target_cv.csv	rows=6
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/outputs/tables/feature_set_ablation_predictions.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/descriptor_baseline/feature_set_ablation_predictions.csv	rows=17850
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/outputs/tables/leave_one_alloy_out_predictions.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/descriptor_baseline/leave_one_alloy_out_predictions.csv	rows=1071
+MISSING_DATA	data/descriptor_baseline	error_diagnostics_summary.csv
+MISSING_DATA	data/descriptor_baseline	largest_residual_cases.csv
+MISSING_DATA	data/descriptor_baseline	elementwise_error_summary.csv
+
+=== data/graph_megnet_gp ===
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/outputs/megnet_graph_dataset/graph_dataset_manifest.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/graph_megnet_gp/graph_dataset_manifest.csv	rows=357
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/outputs/tables/graph_local_descriptors.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/graph_megnet_gp/graph_local_descriptors.csv	rows=149
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/outputs/megnet_latent_grouped/megnet_latent_vectors.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/graph_megnet_gp/megnet_latent_vectors.csv	rows=357
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/outputs/megnet_pretraining_grouped/grouped_split_leakage_audit.json	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/graph_megnet_gp/grouped_split_leakage_audit.json
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/outputs/tables_grouped_gp/megnet_gp_benchmark_results.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/graph_megnet_gp/megnet_gp_benchmark_results.csv	rows=42
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/outputs/tables_grouped_gp/megnet_gp_predictions.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/graph_megnet_gp/megnet_gp_predictions.csv	rows=4998
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/outputs/tables_grouped_gp/megnet_gp_uncertainty_calibration.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/graph_megnet_gp/megnet_gp_uncertainty_calibration.csv	rows=42
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/outputs/tables_grouped_gp/megnet_gp_best_by_target_cv.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/graph_megnet_gp/megnet_gp_best_by_target_cv.csv	rows=6
+MISSING_DATA	data/graph_megnet_gp	loao_elementwise_heatmap_source.csv
+MISSING_DATA	data/graph_megnet_gp	gp_uncertainty_diagnostics.csv
+
+=== data/active_learning ===
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/outputs/tables/active_learning_curves.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/active_learning/active_learning_curves.csv	rows=7200
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/outputs/tables/active_learning_summary.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/active_learning/active_learning_summary.csv	rows=360
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/outputs/tables/active_learning_selected_samples.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/active_learning/active_learning_selected_samples.csv	rows=35640
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/outputs/tables/active_learning_config.json	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/active_learning/active_learning_config.json
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/outputs/tables/active_learning_top_candidate_first_hits.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/active_learning/active_learning_top_candidate_first_hits.csv	rows=180
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/outputs/tables/active_learning_candidate_strategy_summary.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/active_learning/active_learning_candidate_strategy_summary.csv	rows=18
+MISSING_DATA	data/active_learning	top10_recovery_curves.csv
+
+=== data/candidate_screening ===
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/outputs/tables/candidate_mechanistic_filter_table.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/candidate_screening/candidate_mechanistic_filter_table.csv	rows=147
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/outputs/tables/candidate_energy_pivot.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/candidate_screening/candidate_energy_pivot.csv	rows=147
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/outputs/tables/candidate_design_rule_summary_by_M.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/candidate_screening/candidate_design_rule_summary_by_M.csv	rows=8
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/outputs/tables/candidate_design_rule_summary_by_motif.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/candidate_screening/candidate_design_rule_summary_by_motif.csv	rows=5
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/outputs/tables/candidate_design_rule_summary_by_M_and_motif.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/candidate_screening/candidate_design_rule_summary_by_M_and_motif.csv	rows=20
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/outputs/tables/target_specific_top_candidates.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/candidate_screening/target_specific_top_candidates.csv	rows=30
+COPIED	/Users/huitailang/Desktop/third/PtM_MOR_ML_project/outputs/tables/active_learning_candidate_interpretation_key_numbers.json	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/candidate_screening/active_learning_candidate_interpretation_key_numbers.json
+COPIED	/Users/huitailang/Desktop/third/写作与数据/SI/si_audit_package/TableS14_active_learning_protocol.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/candidate_screening/TableS14_active_learning_protocol.csv	rows=13
+COPIED	/Users/huitailang/Desktop/third/写作与数据/SI/si_audit_package/TableS15_complete_candidates.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/candidate_screening/TableS15_complete_candidates.csv	rows=46
+COPIED	/Users/huitailang/Desktop/third/写作与数据/SI/si_audit_package/TableS16_single_target_CO_weakening.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/candidate_screening/TableS16_single_target_CO_weakening.csv	rows=15
+
+=== data/figure_source ===
+COPIED	/Users/huitailang/Desktop/third/写作与数据/3.4/section34_text_and_figure_final/Figure5a_top10_recovery_source.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/figure_source/Figure5a_top10_recovery_source.csv	rows=75
+COPIED	/Users/huitailang/Desktop/third/写作与数据/3.4/section34_text_and_figure_final/Figure5b_candidate_map_source.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/figure_source/Figure5b_candidate_map_source.csv	rows=71
+COPIED	/Users/huitailang/Desktop/third/写作与数据/3.4/section34_text_and_figure_final/Figure5b_single_target_CO_weakening_source.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/figure_source/Figure5b_single_target_CO_weakening_source.csv	rows=6
+COPIED	/Users/huitailang/Desktop/third/写作与数据/3.4/section34_text_and_figure_final/Figure5b_top_complete_candidates_source.csv	->	/Users/huitailang/Downloads/PtM_MOR_GitHub_minimal_release/data/figure_source/Figure5b_top_complete_candidates_source.csv	rows=5
+
+=== SUMMARY ===
+Missing expected files: 7
+Missing list:
+  data/descriptor_baseline	descriptor_baseline_fold_results.csv
+  data/descriptor_baseline	error_diagnostics_summary.csv
+  data/descriptor_baseline	largest_residual_cases.csv
+  data/descriptor_baseline	elementwise_error_summary.csv
+  data/graph_megnet_gp	loao_elementwise_heatmap_source.csv
+  data/graph_megnet_gp	gp_uncertainty_diagnostics.csv
+  data/active_learning	top10_recovery_curves.csv
